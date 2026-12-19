@@ -32,7 +32,7 @@
 
 ## ♨️ Programming languages:
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=java,c,javascript,python" />
+    <img src="https://skillicons.dev/icons?i=java,rust,javascript,python" />
 </div>
 
 ## 🌐 Web technologies:
