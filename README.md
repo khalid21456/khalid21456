@@ -37,7 +37,7 @@
 
 ## 🌐 Web technologies:
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=html,css,nodejs,react,fastapi,tailwind,materialui,redux,spring,next,flask,express,graphql,tanstack" />
+    <img src="https://skillicons.dev/icons?i=html,css,nodejs,react,fastapi,tailwind,materialui,redux,spring,next,flask,express,graphql" />
 </div>
 
 ## 💡 Data Science and AI
